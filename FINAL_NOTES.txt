@@ -1,0 +1,2 @@
+تم إصلاح تسجيل الدخول عبر تثبيت نسخة Firebase Web SDK إلى 10.12.2 في كل الملفات.
+إذا استمر منع الدخول بسبب unauthorized-domain أضف moayeydsede.github.io ضمن Authorized domains في Firebase Auth.

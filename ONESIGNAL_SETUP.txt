@@ -1,0 +1,3 @@
+تم ضبط OneSignal App ID داخل config.js بنجاح.
+باقي خطوة واحدة: ضع رابط Cloudflare Worker داخل workerUrl في config.js ثم ارفع المشروع على GitHub Pages.
+بعدها افتح warehouse.html واضغط تفعيل الإشعارات ثم Allow.
